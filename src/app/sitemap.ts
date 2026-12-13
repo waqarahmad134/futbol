@@ -54,6 +54,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
+  // How to Play hub, English only.
+  out.push({
+    url: `${SITE_URL}/how-to-play/`,
+    lastModified: new Date("2026-12-04"),
+  });
+
   return out;
 }
 
