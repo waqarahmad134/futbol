@@ -95,11 +95,13 @@
     "vitest": "^4.1.12"
   },
   "overrides": {
-    "minimatch": "11.0.1",
+    "minimatch": "11.0.8",
     "glob": "14.0.2",
-    "postcss-selector-parser": "7.1.6",
+    "postcss-selector-parser": "7.1.8",
     "next": {
       "postcss": "8.5.33"
-    }
+    },
+    "effect": "^3.22.1",
+    "js-yaml": "^4.3.3"
   }
 }
